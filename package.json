@@ -1,0 +1,12 @@
+{
+  "name": "pioneer-acres",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pioneer Acres / NFA farm game framework prototype.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}
